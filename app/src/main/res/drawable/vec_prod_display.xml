@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FFEDD5" android:pathData="M180,0 A60,60 0 0,0 240,60 L240,0 Z" />
+    <path android:fillColor="#FED7AA" android:pathData="M0,140 A50,50 0 0,1 50,180 L0,180 Z" />
+    <!-- Phone body -->
+    <path android:fillColor="#1F2937" android:pathData="M82,22 h76 a12,12 0 0,1 12,12 v112 a12,12 0 0,1 -12,12 h-76 a12,12 0 0,1 -12,-12 v-112 a12,12 0 0,1 12,-12 z" />
+    <!-- Screen glow -->
+    <path android:fillColor="#FFFFFF" android:pathData="M86,32 h68 a6,6 0 0,1 6,6 v104 a6,6 0 0,1 -6,6 h-68 a6,6 0 0,1 -6,-6 v-104 a6,6 0 0,1 6,-6 z" />
+    <path android:fillColor="#F97316" android:pathData="M86,32 h68 a6,6 0 0,1 6,6 v48 l-74,26 v-74 a6,6 0 0,1 6,-6 z" />
+    <!-- Touch circle -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.35" android:pathData="M120,66 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M120,66 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- Replaced glass layer icon -->
+    <path android:fillColor="#EA580C" android:pathData="M96,120 h48 v6 h-48 z" />
+    <path android:fillColor="#FDBA74" android:pathData="M104,132 h32 v5 h-32 z" />
+</vector>

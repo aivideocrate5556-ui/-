@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FFEDD5" android:pathData="M120,90 m-64,0 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0" />
+    <!-- Battery terminal -->
+    <path android:fillColor="#334155" android:pathData="M104,26 h32 a4,4 0 0,1 4,4 v8 h-40 v-8 a4,4 0 0,1 4,-4 z" />
+    <!-- Battery body -->
+    <path android:fillColor="#1E293B" android:pathData="M78,36 h84 a12,12 0 0,1 12,12 v98 a12,12 0 0,1 -12,12 h-84 a12,12 0 0,1 -12,-12 v-98 a12,12 0 0,1 12,-12 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M86,46 h68 a6,6 0 0,1 6,6 v90 a6,6 0 0,1 -6,6 h-68 a6,6 0 0,1 -6,-6 v-90 a6,6 0 0,1 6,-6 z" />
+    <!-- Charge fill -->
+    <path android:fillColor="#F97316" android:pathData="M86,82 h68 v60 a6,6 0 0,1 -6,6 h-56 a6,6 0 0,1 -6,-6 z" />
+    <!-- Bolt -->
+    <path android:fillColor="#FFFFFF" android:pathData="M124,62 l-18,32 h14 l-6,28 22,-36 h-14 z" />
+</vector>

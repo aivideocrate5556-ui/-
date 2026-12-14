@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">সবুজ কম্পিউটার</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_categories">ক্যাটাগরি</string>
+    <string name="nav_cart">কার্ট</string>
+    <string name="nav_profile">প্রোফাইল</string>
+    <string name="search_hint">পণ্য বা সার্ভিস খুঁজুন...</string>
+    <string name="confirm_order_whatsapp">অর্ডার কনফার্ম করুন</string>
+</resources>

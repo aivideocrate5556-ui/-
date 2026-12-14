@@ -1,0 +1,6 @@
+{
+  "name": "সবুজ কম্পিউটার",
+  "description": "মোবাইল সার্ভিস, ফটোকপি ঘর ও ইলেকট্রনিক্স পণ্যের অনলাইন দোকান - সবুজ কম্পিউটার",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

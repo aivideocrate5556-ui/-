@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FFEDD5" android:pathData="M120,90 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0" />
+    <!-- USB connector -->
+    <path android:fillColor="#94A3B8" android:pathData="M100,26 h40 v26 h-40 z" />
+    <path android:fillColor="#334155" android:pathData="M108,34 h8 v8 h-8 z" />
+    <path android:fillColor="#334155" android:pathData="M124,34 h8 v8 h-8 z" />
+    <!-- Pendrive body -->
+    <path android:fillColor="#1E293B" android:pathData="M90,50 h60 a8,8 0 0,1 8,8 v84 a16,16 0 0,1 -16,16 h-44 a16,16 0 0,1 -16,-16 v-84 a8,8 0 0,1 8,-8 z" />
+    <!-- Orange stripe -->
+    <path android:fillColor="#F97316" android:pathData="M94,68 h52 v38 a6,6 0 0,1 -6,6 h-40 a6,6 0 0,1 -6,-6 z" />
+    <!-- Keyring hole -->
+    <path android:fillColor="#FFF7ED" android:pathData="M120,136 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+</vector>

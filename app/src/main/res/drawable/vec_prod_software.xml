@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FFEDD5" android:pathData="M120,90 m-68,0 a68,68 0 1,0 136,0 a68,68 0 1,0 -136,0" />
+    <!-- Smartphone -->
+    <path android:fillColor="#1E293B" android:pathData="M78,26 h64 a10,10 0 0,1 10,10 v108 a10,10 0 0,1 -10,10 h-64 a10,10 0 0,1 -10,-10 v-108 a10,10 0 0,1 10,-10 z" />
+    <path android:fillColor="#FFFBF7" android:pathData="M82,35 h56 v106 h-56 z" />
+    <!-- Code & update bars -->
+    <path android:fillColor="#F97316" android:pathData="M90,48 h40 v10 h-40 z" />
+    <path android:fillColor="#FDBA74" android:pathData="M90,66 h28 v6 h-28 z" />
+    <path android:fillColor="#FED7AA" android:pathData="M90,78 h36 v6 h-36 z" />
+    <!-- Progress bar -->
+    <path android:fillColor="#E2E8F0" android:pathData="M90,118 h40 a4,4 0 0,1 4,4 v0 a4,4 0 0,1 -4,4 h-40 a4,4 0 0,1 -4,-4 v0 a4,4 0 0,1 4,-4 z" />
+    <path android:fillColor="#16A34A" android:pathData="M90,118 h30 a4,4 0 0,1 4,4 v0 a4,4 0 0,1 -4,4 h-30 a4,4 0 0,1 -4,-4 v0 a4,4 0 0,1 4,-4 z" />
+    <!-- Shield badge -->
+    <path android:fillColor="#F97316" android:pathData="M158,64 l24,10 v22 c0,16 -10,28 -24,34 c-14,-6 -24,-18 -24,-34 v-22 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M155,103 l-9,-9 4,-4 5,5 12,-12 4,4 z" />
+</vector>

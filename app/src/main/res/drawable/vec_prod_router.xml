@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FFEDD5" android:pathData="M120,90 m-66,0 a66,66 0 1,0 132,0 a66,66 0 1,0 -132,0" />
+    <!-- Antennas -->
+    <path android:fillColor="#334155" android:pathData="M68,46 h8 a3,3 0 0,1 3,3 v64 h-14 v-64 a3,3 0 0,1 3,-3 z" />
+    <path android:fillColor="#334155" android:pathData="M164,46 h8 a3,3 0 0,1 3,3 v64 h-14 v-64 a3,3 0 0,1 3,-3 z" />
+    <!-- Wi-Fi waves -->
+    <path android:fillColor="#00000000" android:strokeColor="#F97316" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M96,62 Q120,42 144,62" />
+    <path android:fillColor="#00000000" android:strokeColor="#FB923C" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M106,76 Q120,62 134,76" />
+    <!-- Router body -->
+    <path android:fillColor="#FFFFFF" android:pathData="M56,108 h128 a10,10 0 0,1 10,10 v24 a10,10 0 0,1 -10,10 h-128 a10,10 0 0,1 -10,-10 v-24 a10,10 0 0,1 10,-10 z" />
+    <path android:fillColor="#EA580C" android:pathData="M56,108 h128 a10,10 0 0,1 10,10 v6 h-148 v-6 a10,10 0 0,1 10,-10 z" />
+    <!-- Status LEDs -->
+    <path android:fillColor="#22C55E" android:pathData="M84,132 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#22C55E" android:pathData="M102,132 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#F97316" android:pathData="M120,132 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#22C55E" android:pathData="M138,132 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

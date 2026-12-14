@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FFEDD5" android:pathData="M120,90 m-66,0 a66,66 0 1,0 132,0 a66,66 0 1,0 -132,0" />
+    <!-- Laminated card base -->
+    <path android:fillColor="#CBD5E1" android:pathData="M56,42 h128 a10,10 0 0,1 10,10 v76 a10,10 0 0,1 -10,10 h-128 a10,10 0 0,1 -10,-10 v-76 a10,10 0 0,1 10,-10 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M62,48 h116 a6,6 0 0,1 6,6 v64 a6,6 0 0,1 -6,6 h-116 a6,6 0 0,1 -6,-6 v-64 a6,6 0 0,1 6,-6 z" />
+    <!-- Passport photo slot -->
+    <path android:fillColor="#F97316" android:pathData="M72,58 h38 v46 h-38 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M91,73 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M77,104 c0,-9 6,-15 14,-15 s14,6 14,15 z" />
+    <!-- ID text lines -->
+    <path android:fillColor="#EA580C" android:pathData="M120,62 h52 v8 h-52 z" />
+    <path android:fillColor="#94A3B8" android:pathData="M120,78 h46 v5 h-46 z" />
+    <path android:fillColor="#CBD5E1" android:pathData="M120,89 h40 v5 h-40 z" />
+    <path android:fillColor="#FDBA74" android:pathData="M120,100 h32 v5 h-32 z" />
+</vector>

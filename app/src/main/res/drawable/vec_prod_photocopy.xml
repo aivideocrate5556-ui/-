@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v180h-240z" />
+    <path android:fillColor="#FED7AA" android:pathData="M0,0 h85 l-85,85 z" />
+    <!-- Stack of papers -->
+    <path android:fillColor="#E2E8F0" android:pathData="M62,38 h96 a6,6 0 0,1 6,6 v106 a6,6 0 0,1 -6,6 h-96 a6,6 0 0,1 -6,-6 v-106 a6,6 0 0,1 6,-6 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M72,30 h96 a6,6 0 0,1 6,6 v106 a6,6 0 0,1 -6,6 h-96 a6,6 0 0,1 -6,-6 v-106 a6,6 0 0,1 6,-6 z" />
+    <!-- Color print bars -->
+    <path android:fillColor="#F97316" android:pathData="M84,46 h72 v14 h-72 z" />
+    <path android:fillColor="#38BDF8" android:pathData="M84,68 h32 v22 h-32 z" />
+    <path android:fillColor="#FACC15" android:pathData="M122,68 h34 v10 h-34 z" />
+    <path android:fillColor="#EC4899" android:pathData="M122,82 h34 v8 h-34 z" />
+    <!-- Text lines -->
+    <path android:fillColor="#94A3B8" android:pathData="M84,102 h72 v5 h-72 z" />
+    <path android:fillColor="#CBD5E1" android:pathData="M84,114 h56 v5 h-56 z" />
+    <path android:fillColor="#CBD5E1" android:pathData="M84,126 h64 v5 h-64 z" />
+    <!-- 100 badge -->
+    <path android:fillColor="#EA580C" android:pathData="M168,122 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M158,116 h20 v12 h-20 z" />
+</vector>
